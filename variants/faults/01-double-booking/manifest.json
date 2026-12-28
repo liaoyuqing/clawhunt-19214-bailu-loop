@@ -1,0 +1,8 @@
+{
+  "id": "01-double-booking",
+  "title": "同一时段重复预约未被拒绝",
+  "expectFailAny": [
+    "API-09"
+  ],
+  "description": "去掉同居民同时段重叠预约的冲突检查，重复预约被接受。"
+}

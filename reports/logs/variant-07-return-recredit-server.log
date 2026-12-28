@@ -1,0 +1,31 @@
+   ▲ Next.js 15.5.31
+   - Local:        http://<loopback>:<port>
+   - Network:      http://<loopback>:<port>
+
+ ✓ Starting...
+ ✓ Ready in 982ms
+
+(node:11112) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[api] POST /api/items/IT_61df956ea7d340/award Error: UNIQUE constraint failed: points_ledger.request_key
+    at Object.o (<work>
+    at <unknown> (<work>
+    at w (<work>
+    at D (<work>
+    at async k (<work>
+    at async g (<work> {
+  code: 'ERR_SQLITE_ERROR',
+  errcode: 2067,
+  errstr: 'constraint failed'
+}
+[api] POST /api/items/IT_be0b60968a9b4d/award Error: UNIQUE constraint failed: points_ledger.request_key
+    at Object.o (<work>
+    at <unknown> (<work>
+    at w (<work>
+    at D (<work>
+    at async k (<work>
+    at async g (<work> {
+  code: 'ERR_SQLITE_ERROR',
+  errcode: 2067,
+  errstr: 'constraint failed'
+}

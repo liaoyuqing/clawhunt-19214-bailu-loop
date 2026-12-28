@@ -1,0 +1,24 @@
+{
+  "name": "bailu-loop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node tests/baseline.test.mjs",
+    "reset": "node scripts/reset.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.2.3"
+  }
+}

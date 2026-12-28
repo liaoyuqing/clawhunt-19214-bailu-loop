@@ -1,0 +1,46 @@
+> bailu-loop@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.31
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 16.5s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/13) ...
+   Generating static pages (3/13) 
+   Generating static pages (6/13) 
+   Generating static pages (9/13) 
+ ✓ Generating static pages (13/13)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    3.05 kB         109 kB
+├ ○ /_not-found                            995 B         104 kB
+├ ○ /admin                               3.07 kB         109 kB
+├ ƒ /api/[...path]                         126 B         103 kB
+├ ○ /appointments                        3.58 kB         110 kB
+├ ○ /audit                                2.7 kB         109 kB
+├ ○ /disputes                            3.24 kB         109 kB
+├ ○ /exchanges                           3.34 kB         109 kB
+├ ○ /items                               3.71 kB         110 kB
+├ ƒ /items/[id]                          6.63 kB         113 kB
+├ ƒ /login                                 126 B         103 kB
+├ ○ /points                              3.87 kB         110 kB
+├ ○ /receivers                           2.41 kB         108 kB
+└ ○ /tasks                               3.45 kB         109 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-f88acc133a702bcb.js       46.4 kB
+  ├ chunks/4bd1b696-d0b886d72abe9e30.js  54.2 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+(node:36924) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31992) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

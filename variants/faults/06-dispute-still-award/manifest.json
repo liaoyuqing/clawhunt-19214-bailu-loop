@@ -1,0 +1,8 @@
+{
+  "id": "06-dispute-still-award",
+  "title": "争议未决期间仍入账",
+  "expectFailAny": [
+    "API-17"
+  ],
+  "description": "发分接口不再拦截争议未决物品，争议中的物品照常入账。"
+}

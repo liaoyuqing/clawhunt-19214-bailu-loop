@@ -1,0 +1,8 @@
+{
+  "id": "09-hidden-button-only",
+  "title": "仅隐藏按钮而无服务端授权",
+  "expectFailAny": [
+    "API-07"
+  ],
+  "description": "受理接口去掉登记员角色与站点校验，界面仍隐藏按钮，但居民或跨站用户直接调用接口即可受理。"
+}

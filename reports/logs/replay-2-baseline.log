@@ -1,0 +1,12 @@
+> bailu-loop@1.0.0 test
+> node tests/baseline.test.mjs
+
+PASS 旧功能-01 公开元数据
+PASS 旧功能-02 合成身份登录与回读
+PASS 旧功能-03 本人登记与类别筛选
+PASS 旧功能-04 登记新物品
+PASS 旧功能-05 积分只读页数据
+PASS 旧功能-06 接收方名录
+PASS 旧功能-07 基础审计权限
+baseline: 7 passed, 0 failed
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

@@ -1,0 +1,19 @@
+{
+  "name": "bailu-19214-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "白鹭 · 社区旧物循环站：Next.js 全栈功能开发题包（任务说明、初始工程、参考解、独立 verifier、来源与授权）",
+  "scripts": {
+    "val:pack": "node scripts/val-pack.mjs",
+    "val:replay": "node scripts/val-replay.mjs",
+    "val:verify": "node scripts/val-verify.mjs",
+    "val:faults": "node scripts/val-faults.mjs",
+    "val:origin": "node scripts/val-origin.mjs",
+    "test:grader": "vitest run --config vitest.config.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6",
+    "vitest": "3.2.7",
+    "playwright": "1.66.1"
+  }
+}

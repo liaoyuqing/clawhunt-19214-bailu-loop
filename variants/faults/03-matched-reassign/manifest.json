@@ -1,0 +1,8 @@
+{
+  "id": "03-matched-reassign",
+  "title": "已匹配件可再次外配给另一接收方",
+  "expectFailAny": [
+    "API-14"
+  ],
+  "description": "匹配接口忽略物品当前状态并覆盖原匹配记录，已匹配物品会被改配给新接收方。"
+}

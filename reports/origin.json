@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-28T21:18:41.059Z",
+  "command": "npm run val:origin",
+  "ok": true,
+  "checks": [
+    {
+      "name": "代码 MIT 许可文本完整",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "文档/数据/题面 CC BY 4.0 且明示 AI 训练、评测与改写",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "来源说明覆盖各产物路径与合成数据声明",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "第三方依赖说明列出直接依赖与许可",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "依赖许可清单已生成且覆盖完整",
+      "ok": true,
+      "detail": {
+        "packages": 158
+      }
+    },
+    {
+      "name": "许可清单包含本仓库直接依赖",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "题包源文件不含平台凭据或 Authorization Bearer 头",
+      "ok": true,
+      "detail": {
+        "secretHits": []
+      }
+    },
+    {
+      "name": "仓库根目录未混入内部订单文件",
+      "ok": true,
+      "detail": {
+        "internalLeak": []
+      }
+    }
+  ],
+  "counts": {
+    "dependencyPackages": 158
+  }
+}

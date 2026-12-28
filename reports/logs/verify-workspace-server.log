@@ -1,0 +1,9 @@
+   ▲ Next.js 15.5.31
+   - Local:        http://<loopback>:<port>
+   - Network:      http://<loopback>:<port>
+
+ ✓ Starting...
+ ✓ Ready in 835ms
+
+(node:9800) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

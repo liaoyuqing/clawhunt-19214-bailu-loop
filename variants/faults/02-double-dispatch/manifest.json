@@ -1,0 +1,8 @@
+{
+  "id": "02-double-dispatch",
+  "title": "并发派单出现两名取件员",
+  "expectFailAny": [
+    "API-11"
+  ],
+  "description": "派单不校验已派状态、不做条件更新，且移除任务对预约的唯一约束，同一预约可产生两个任务。"
+}

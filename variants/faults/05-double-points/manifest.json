@@ -1,0 +1,8 @@
+{
+  "id": "05-double-points",
+  "title": "重复发积分",
+  "expectFailAny": [
+    "API-15"
+  ],
+  "description": "去掉已入账检查与入账唯一索引，使用新请求号再次发分会重复入账。"
+}

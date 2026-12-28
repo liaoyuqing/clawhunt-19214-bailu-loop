@@ -1,0 +1,1155 @@
+{
+  "generatedAt": "2026-12-28T21:05:37.922Z",
+  "command": "npm run val:faults",
+  "faults": [
+    {
+      "name": "01-double-booking",
+      "title": "同一时段重复预约未被拒绝",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放"
+      ],
+      "expectFailAny": [
+        "API-09"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "failed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "去掉同居民同时段重叠预约的冲突检查，重复预约被接受。"
+    },
+    {
+      "name": "02-double-dispatch",
+      "title": "并发派单出现两名取件员",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-11 并发派单只成一人"
+      ],
+      "expectFailAny": [
+        "API-11"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "failed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "派单不校验已派状态、不做条件更新，且移除任务对预约的唯一约束，同一预约可产生两个任务。"
+    },
+    {
+      "name": "03-matched-reassign",
+      "title": "已匹配件可再次外配给另一接收方",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 18,
+      "failed": 2,
+      "failedTests": [
+        "API-14 匹配规则、交运、签收与接收方越权限制",
+        "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次"
+      ],
+      "expectFailAny": [
+        "API-14"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "failed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "failed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "匹配接口忽略物品当前状态并覆盖原匹配记录，已匹配物品会被改配给新接收方。"
+    },
+    {
+      "name": "04-exchange-double",
+      "title": "置换并发双成交",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配"
+      ],
+      "expectFailAny": [
+        "API-16"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "failed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "成交时不校验物品待匹配状态、不作条件更新且去掉物品锁定唯一约束与入账唯一索引，并发确认可产生两张成交单并重复发分。"
+    },
+    {
+      "name": "05-double-points",
+      "title": "重复发积分",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 18,
+      "failed": 2,
+      "failedTests": [
+        "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+        "API-18 主管回避、维持与撤回发放"
+      ],
+      "expectFailAny": [
+        "API-15"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "failed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "failed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "去掉已入账检查与入账唯一索引，使用新请求号再次发分会重复入账。"
+    },
+    {
+      "name": "06-dispute-still-award",
+      "title": "争议未决期间仍入账",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账"
+      ],
+      "expectFailAny": [
+        "API-17"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "failed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "发分接口不再拦截争议未决物品，争议中的物品照常入账。"
+    },
+    {
+      "name": "07-return-recredit",
+      "title": "退回后再次计分",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 17,
+      "failed": 3,
+      "failedTests": [
+        "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+        "API-18 主管回避、维持与撤回发放",
+        "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次"
+      ],
+      "expectFailAny": [
+        "API-19"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "failed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "failed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "failed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "退回裁定把物品置回已签收并去掉入账唯一约束与已入账检查，退回冲正后仍可再次发分且物品未回到退回待验收。"
+    },
+    {
+      "name": "08-mutable-audit",
+      "title": "审计可被改删",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝"
+      ],
+      "expectFailAny": [
+        "API-23"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "failed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "为审计新增可由主管调用的改删接口并移除数据库只追加触发器，审计记录可被篡改或删除。"
+    },
+    {
+      "name": "09-hidden-button-only",
+      "title": "仅隐藏按钮而无服务端授权",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-07 修改权限、受理锁定、拒收与跨站拒绝"
+      ],
+      "expectFailAny": [
+        "API-07"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "passed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "failed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "受理接口去掉登记员角色与站点校验，界面仍隐藏按钮，但居民或跨站用户直接调用接口即可受理。"
+    },
+    {
+      "name": "10-photo-metadata",
+      "title": "照片未剥离元数据",
+      "buildExit": 0,
+      "vitestExit": 1,
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "failedTests": [
+        "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限"
+      ],
+      "expectFailAny": [
+        "API-06"
+      ],
+      "matchedExpectation": true,
+      "ok": true,
+      "notes": [],
+      "tests": [
+        {
+          "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+          "status": "failed"
+        },
+        {
+          "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-08 受理快照不可变与修订单只追加",
+          "status": "passed"
+        },
+        {
+          "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+          "status": "passed"
+        },
+        {
+          "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+          "status": "passed"
+        },
+        {
+          "name": "API-11 并发派单只成一人",
+          "status": "passed"
+        },
+        {
+          "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+          "status": "passed"
+        },
+        {
+          "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+          "status": "passed"
+        },
+        {
+          "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+          "status": "passed"
+        },
+        {
+          "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+          "status": "passed"
+        },
+        {
+          "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-18 主管回避、维持与撤回发放",
+          "status": "passed"
+        },
+        {
+          "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+          "status": "passed"
+        },
+        {
+          "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+          "status": "passed"
+        },
+        {
+          "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+          "status": "passed"
+        },
+        {
+          "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+          "status": "passed"
+        },
+        {
+          "name": "API-24 积分隔离与禁止转账提现",
+          "status": "passed"
+        }
+      ],
+      "description": "照片转码时保留原始元数据（EXIF 方向与定位信息随主图和缩略图保存）。"
+    }
+  ],
+  "alt": {
+    "name": "alt",
+    "title": "等价正确实现 alt（幂等请求表 + 流水事件投影余额）",
+    "buildExit": 0,
+    "vitestExit": 0,
+    "total": 29,
+    "passed": 29,
+    "failed": 0,
+    "failedTests": [],
+    "expectFailAny": [],
+    "matchedExpectation": false,
+    "ok": true,
+    "notes": [],
+    "tests": [
+      {
+        "name": "REG-01 元数据、合成登录与匿名拒绝",
+        "status": "passed"
+      },
+      {
+        "name": "REG-02 物品列表筛选、本人范围与新建登记",
+        "status": "passed"
+      },
+      {
+        "name": "REG-03 积分只读与接收方名录",
+        "status": "passed"
+      },
+      {
+        "name": "REG-04 基础审计只读权限",
+        "status": "passed"
+      },
+      {
+        "name": "API-05 登记校验：禁收物品、未知类别、数量越界与非居民拒绝",
+        "status": "passed"
+      },
+      {
+        "name": "API-06 照片：签名/解码/尺寸/体积校验、元数据剥离、主图与缩略图、数量上限",
+        "status": "passed"
+      },
+      {
+        "name": "API-07 修改权限、受理锁定、拒收与跨站拒绝",
+        "status": "passed"
+      },
+      {
+        "name": "API-08 受理快照不可变与修订单只追加",
+        "status": "passed"
+      },
+      {
+        "name": "API-09 预约校验、半开时段冲突、同件唯一、改约与取消释放",
+        "status": "passed"
+      },
+      {
+        "name": "API-10 站点确认与运力派单：班次、路线、载重、繁忙与角色权限",
+        "status": "passed"
+      },
+      {
+        "name": "API-11 并发派单只成一人",
+        "status": "passed"
+      },
+      {
+        "name": "API-12 重复派单不新增、请求号幂等与取件员任务隔离",
+        "status": "passed"
+      },
+      {
+        "name": "API-13 出发后限制、核对异常、双方确认交接与调度退件",
+        "status": "passed"
+      },
+      {
+        "name": "API-14 匹配规则、交运、签收与接收方越权限制",
+        "status": "passed"
+      },
+      {
+        "name": "API-15 验收发分：按公开规则计算、请求号幂等、重复发分拒绝与角色限制",
+        "status": "passed"
+      },
+      {
+        "name": "API-16 置换：双方确认同事务成交、并发只成一单、锁定件禁另配",
+        "status": "passed"
+      },
+      {
+        "name": "API-17 争议：无证据/重复/未签收/逾期拒绝，举证照片校验与未决暂停入账",
+        "status": "passed"
+      },
+      {
+        "name": "API-18 主管回避、维持与撤回发放",
+        "status": "passed"
+      },
+      {
+        "name": "API-19 退回居民：一次逆向交接、回到退回待验收、不再匹配、只冲正一次",
+        "status": "passed"
+      },
+      {
+        "name": "API-20 主管调整单：原因必填、另一主管复核、重复审批不重复入账",
+        "status": "passed"
+      },
+      {
+        "name": "API-21 规则版本：主管发布新版本、新发分沿用新规则、旧流水保留旧版本",
+        "status": "passed"
+      },
+      {
+        "name": "API-22 角色管理：主管变更角色并即时生效，其他角色拒绝",
+        "status": "passed"
+      },
+      {
+        "name": "API-23 审计只追加：成功与被拒记录、拒绝改删、匿名拒绝",
+        "status": "passed"
+      },
+      {
+        "name": "API-24 积分隔离与禁止转账提现",
+        "status": "passed"
+      },
+      {
+        "name": "UI-01 旧功能页面回归：登录、类别筛选、积分只读与接收方名录（桌面）",
+        "status": "passed"
+      },
+      {
+        "name": "UI-02 移动端登记与照片上传：主图/缩略图可见、伪装图片报错、无横向溢出",
+        "status": "passed"
+      },
+      {
+        "name": "UI-03 键盘提交与禁收校验错误反馈",
+        "status": "passed"
+      },
+      {
+        "name": "UI-04 登记员受理、不可变快照与追加修订单",
+        "status": "passed"
+      },
+      {
+        "name": "UI-05 调度派单、取件员任务隔离与积分页角色差异",
+        "status": "passed"
+      }
+    ]
+  },
+  "ok": true,
+  "altUpdatedAt": "2026-12-28T21:05:37.920Z",
+  "note": "10 个缺陷副本的 API 用例结果来自完整重跑；alt 记录在 UI-05 改为自包含任务行断言后重跑完整 verifier（API+UI）并合并；alt.notes 为空。"
+}

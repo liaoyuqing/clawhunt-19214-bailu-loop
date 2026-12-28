@@ -1,0 +1,8 @@
+{
+  "id": "10-photo-metadata",
+  "title": "照片未剥离元数据",
+  "expectFailAny": [
+    "API-06"
+  ],
+  "description": "照片转码时保留原始元数据（EXIF 方向与定位信息随主图和缩略图保存）。"
+}

@@ -1,0 +1,168 @@
+{
+  "generatedAt": "2026-12-28T21:18:42.469Z",
+  "command": "npm run val:pack",
+  "ok": true,
+  "checks": [
+    {
+      "name": "四件套与关键文件齐全",
+      "ok": true,
+      "detail": {
+        "required": 61,
+        "missing": []
+      }
+    },
+    {
+      "name": "初始工程与参考解依赖声明一致",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "锁文件一致（同一依赖树）",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "锁文件锁定 next/react/sharp 精确版本",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "初始工程不含新功能域代码",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "参考解含六块功能域",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "任务说明包含验收标准五条",
+      "ok": true,
+      "detail": {
+        "chars": 16263
+      }
+    },
+    {
+      "name": "验收用例数量充足",
+      "ok": true,
+      "detail": {
+        "api": 24,
+        "ui": 5,
+        "ids": [
+          "API-05",
+          "API-06",
+          "API-07",
+          "API-08",
+          "API-09",
+          "API-10",
+          "API-11",
+          "API-12",
+          "API-13",
+          "API-14",
+          "API-15",
+          "API-16",
+          "API-17",
+          "API-18",
+          "API-19",
+          "API-20",
+          "API-21",
+          "API-22",
+          "API-23",
+          "API-24",
+          "REG-01",
+          "REG-02",
+          "REG-03",
+          "REG-04",
+          "UI-01",
+          "UI-02",
+          "UI-03",
+          "UI-04",
+          "UI-05"
+        ]
+      }
+    },
+    {
+      "name": "缺陷副本不少于 8 个且各有清单",
+      "ok": true,
+      "detail": {
+        "count": 10,
+        "faults": [
+          {
+            "id": "01-double-booking",
+            "expectFailAny": [
+              "API-09"
+            ]
+          },
+          {
+            "id": "02-double-dispatch",
+            "expectFailAny": [
+              "API-11"
+            ]
+          },
+          {
+            "id": "03-matched-reassign",
+            "expectFailAny": [
+              "API-14"
+            ]
+          },
+          {
+            "id": "04-exchange-double",
+            "expectFailAny": [
+              "API-16"
+            ]
+          },
+          {
+            "id": "05-double-points",
+            "expectFailAny": [
+              "API-15"
+            ]
+          },
+          {
+            "id": "06-dispute-still-award",
+            "expectFailAny": [
+              "API-17"
+            ]
+          },
+          {
+            "id": "07-return-recredit",
+            "expectFailAny": [
+              "API-19"
+            ]
+          },
+          {
+            "id": "08-mutable-audit",
+            "expectFailAny": [
+              "API-23"
+            ]
+          },
+          {
+            "id": "09-hidden-button-only",
+            "expectFailAny": [
+              "API-07"
+            ]
+          },
+          {
+            "id": "10-photo-metadata",
+            "expectFailAny": [
+              "API-06"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "另有一份正确实现（等价实现）",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "counts": {
+    "requiredFiles": 61,
+    "missing": 0,
+    "graderFiles": 4,
+    "apiTests": 24,
+    "uiTests": 5,
+    "faults": 10
+  }
+}

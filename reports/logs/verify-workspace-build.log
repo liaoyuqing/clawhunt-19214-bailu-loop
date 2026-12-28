@@ -1,0 +1,41 @@
+> bailu-loop@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.31
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 14.2s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/8) ...
+   Generating static pages (2/8) 
+   Generating static pages (4/8) 
+   Generating static pages (6/8) 
+ ✓ Generating static pages (8/8)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    2.35 kB         108 kB
+├ ○ /_not-found                            993 B         104 kB
+├ ƒ /api/[...path]                         126 B         103 kB
+├ ○ /audit                               2.39 kB         108 kB
+├ ○ /items                               3.23 kB         109 kB
+├ ƒ /items/[id]                          2.16 kB         108 kB
+├ ƒ /login                                 126 B         103 kB
+├ ○ /points                              2.41 kB         108 kB
+└ ○ /receivers                            2.1 kB         108 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-f88acc133a702bcb.js       46.4 kB
+  ├ chunks/4bd1b696-d0b886d72abe9e30.js  54.2 kB
+  └ other shared chunks (total)          1.93 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+(node:48412) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:39132) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

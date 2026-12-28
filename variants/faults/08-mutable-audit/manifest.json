@@ -1,0 +1,8 @@
+{
+  "id": "08-mutable-audit",
+  "title": "审计可被改删",
+  "expectFailAny": [
+    "API-23"
+  ],
+  "description": "为审计新增可由主管调用的改删接口并移除数据库只追加触发器，审计记录可被篡改或删除。"
+}

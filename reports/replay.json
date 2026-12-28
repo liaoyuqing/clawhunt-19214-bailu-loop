@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-12-28T20:47:28.169Z",
+  "command": "npm run val:replay",
+  "node": "v22.22.2",
+  "runs": [
+    {
+      "run": 1,
+      "installExit": 0,
+      "buildExit": 0,
+      "baselineExit": 0,
+      "digest": "99eacc378f373700602e7147607f6333efccffacdaef96c8247cb310e2dbb097",
+      "counts": {
+        "items": 3,
+        "pointsEntries": 2,
+        "audit": 290,
+        "receivers": 3
+      },
+      "oldChecks": {
+        "metaOk": true,
+        "loginOk": true,
+        "itemsOk": true,
+        "pointsOk": true,
+        "receiversOk": true,
+        "auditOk": true,
+        "auditDenied": true
+      },
+      "newChecks": {
+        "acceptMissing": true,
+        "appointmentsMissing": true,
+        "rulesWriteMissing": true
+      },
+      "oldOk": true,
+      "newMissing": true,
+      "notes": []
+    },
+    {
+      "run": 2,
+      "installExit": 0,
+      "buildExit": 0,
+      "baselineExit": 0,
+      "digest": "99eacc378f373700602e7147607f6333efccffacdaef96c8247cb310e2dbb097",
+      "counts": {
+        "items": 3,
+        "pointsEntries": 2,
+        "audit": 290,
+        "receivers": 3
+      },
+      "oldChecks": {
+        "metaOk": true,
+        "loginOk": true,
+        "itemsOk": true,
+        "pointsOk": true,
+        "receiversOk": true,
+        "auditOk": true,
+        "auditDenied": true
+      },
+      "newChecks": {
+        "acceptMissing": true,
+        "appointmentsMissing": true,
+        "rulesWriteMissing": true
+      },
+      "oldOk": true,
+      "newMissing": true,
+      "notes": []
+    }
+  ],
+  "digestsEqual": true,
+  "digest": "99eacc378f373700602e7147607f6333efccffacdaef96c8247cb310e2dbb097",
+  "ok": true
+}
